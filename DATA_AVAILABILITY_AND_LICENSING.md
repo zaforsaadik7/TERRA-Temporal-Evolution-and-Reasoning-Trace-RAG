@@ -2,7 +2,7 @@
 
 **Release Date:** 2026-11-12  
 **Release Tag:** `v1.0.0`  
-**Kaggle Dataset Archive:** [https://www.kaggle.com/datasets/zaforsaadik/terra-scotus-legal-benchmark](https://www.kaggle.com/datasets/zaforsaadik/terra-scotus-legal-benchmark)  
+**Kaggle Dataset Archive:** [https://www.kaggle.com/datasets/zaforsaadik/terra-scotus-10k-20k-review](https://www.kaggle.com/datasets/zaforsaadik/terra-scotus-10k-20k-review)  
 **GitHub Release Tag:** [https://github.com/zaforsaadik7/TERRA-Temporal-Evolution-and-Reasoning-Trace-RAG/releases/tag/v1.0.0](https://github.com/zaforsaadik7/TERRA-Temporal-Evolution-and-Reasoning-Trace-RAG/releases/tag/v1.0.0)  
 **Total Released Volume:** 2.847 GB across 11 canonical artifacts
 
@@ -36,7 +36,7 @@
 ### B. Team-Created Derivatives (Benchmarks, Graphs, and Evaluations)
 - **Artifacts:** `terra_350_benchmark.json`, `terra_eeg_index_20k.json`, selection manifests, and all raw evaluation/telemetry logs.
 - **License:** Creative Commons Attribution 4.0 International (CC-BY 4.0).
-- **Attribution Requirement:** Users must cite the TERRA Research Paper: *TERRA: Temporal Evolution and Reasoning-Trace RAG for Non-Stationary Legal Precedent* (2026).
+- **Attribution Requirement:** Users must cite the TERRA Research Paper: *Unifying Event Evolution Graphs and Generic Procedural Scaffolds via Semantic Entailment: A Dual-Phase Architecture for Judicial GraphRAG* (2026).
 
 ### C. Software Codebase
 - **License:** MIT License for all execution engines, baseline runners, router classifiers, and evaluation scripts.
